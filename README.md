@@ -64,3 +64,30 @@ $ forge --help
 $ anvil --help
 $ cast --help
 ```
+# Arc Builder Reputation Tracker
+
+A Solidity smart contract for tracking and rewarding builder contributions on the **Arc Network Testnet**.  
+This contract allows builders to register, accumulate reputation points, and have their contributions tracked on-chain.
+
+---
+
+## 🏗 Project Overview
+
+- **Goal:** Reward and track builders’ contributions to the Arc Network Testnet.  
+- **Admin:** The contract deployer can award points for verified contributions.  
+- **Builder:** Anyone can register and accumulate reputation points.  
+- **Transparency:** All scores are publicly viewable on-chain.
+
+---
+
+## ⚡ Features
+
+- Register builders with `registerBuilder(string name)`  
+- Award contribution points with `addContribution(address builder, uint256 points)`  
+- View builder reputation with `getReputation(address builder)`  
+- List all registered builders with `getAllBuilders()`  
+
+---
+
+## 📂 Project Structure
+
